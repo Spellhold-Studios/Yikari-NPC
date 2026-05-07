@@ -16,6 +16,7 @@ LANGUAGE ~English~ ~English~ ~Yikari/Translations/English/setup.tra~
 LANGUAGE ~French~ ~Francais~ ~Yikari/Translations/Francais/setup.tra~
 LANGUAGE ~Russian~ ~Russian~ ~Yikari/Translations/Russian/setup.tra~
 LANGUAGE ~Italian~ ~Italian~ ~Yikari/Translations/Italian/setup.tra~
+LANGUAGE ~Schinese~ ~Schinese~ ~Yikari/Translations/Schinese/setup.tra~
 
 BEGIN @1
 
